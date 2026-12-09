@@ -1,0 +1,26 @@
+Variable,Gain (%)
+CompetitionDistance,24.992
+Store,24.404
+Promo,17.157
+CompetitionOpenMonths,9.113
+WeekOfYear,7.124
+Promo2Weeks,2.663
+Assortment_c,2.169
+StoreType_b,2.125
+StoreType_c,2.121
+Assortment_b,1.788
+Day,1.448
+Month,1.349
+HasCompetitionDate,1.232
+StoreType_d,1.143
+Promo2Active,0.942
+Year,0.072
+Season,0.068
+IsMonthEnd,0.048
+IsPromoMonth,0.023
+StateHoliday_c,0.015
+DayOfWeek,0.002
+IsMonthStart,0.0
+StateHoliday_b,0.0
+SchoolHoliday,0.0
+StateHoliday_a,0.0

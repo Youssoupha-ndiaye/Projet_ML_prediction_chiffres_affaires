@@ -1,0 +1,3 @@
+,MAE,RMSE,R²,MAPE (%)
+Baseline (moyenne),1949.582,2488.997,-0.003,31.561
+LightGBM optimisé,763.457,1003.964,0.837,11.728
