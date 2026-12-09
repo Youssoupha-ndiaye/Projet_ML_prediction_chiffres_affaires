@@ -1,0 +1,7 @@
+Modèle,Version,MAE moyen,RMSE moyen,Temps moyen (s)
+LightGBM,Optimisée,801.74,1136.11,41.48
+HistGradientBoosting,Optimisée,867.73,1217.69,30.91
+LightGBM,Initiale,1011.5,1378.59,20.32
+HistGradientBoosting,Initiale,1014.81,1385.9,26.01
+Random Forest,Initiale,1008.02,1420.27,
+Baseline,Initiale,1886.01,2362.89,
